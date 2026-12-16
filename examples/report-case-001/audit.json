@@ -1,0 +1,1909 @@
+{
+  "tool_calls": [
+    {
+      "seq": 1,
+      "actor": "agent",
+      "tool": "detections",
+      "args": {
+        "limit": 10000
+      },
+      "result_sha256": "27eda90bb4922ee2",
+      "result_bytes": 8087
+    },
+    {
+      "seq": 2,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50
+      },
+      "result_sha256": "1dd435fc39e359ff",
+      "result_bytes": 8259
+    },
+    {
+      "seq": 3,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "svcupd.exe"
+      },
+      "result_sha256": "57347301b5ba1c2d",
+      "result_bytes": 571
+    },
+    {
+      "seq": 4,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "svcupd.exe",
+        "limit": 50
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 5,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 6,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 7,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 8,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 9,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 10,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 11,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 12,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 13,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 14,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "schtasks.exe"
+      },
+      "result_sha256": "380543a1941e032e",
+      "result_bytes": 457
+    },
+    {
+      "seq": 15,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 16,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 17,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 18,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 19,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 20,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 21,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 22,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 23,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 24,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 25,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 26,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 27,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 28,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "powershell.exe"
+      },
+      "result_sha256": "e9c2c4d89ea7e8dd",
+      "result_bytes": 1084
+    },
+    {
+      "seq": 29,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 30,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 31,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 32,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 33,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50
+      },
+      "result_sha256": "e33c4d1a671fcb28",
+      "result_bytes": 1512
+    },
+    {
+      "seq": 34,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50
+      },
+      "result_sha256": "1dd435fc39e359ff",
+      "result_bytes": 8259
+    },
+    {
+      "seq": 35,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "185.220.101.47"
+      },
+      "result_sha256": "8bf589763ca1368a",
+      "result_bytes": 375
+    },
+    {
+      "seq": 36,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "185.220.101.47",
+        "limit": 50
+      },
+      "result_sha256": "1499b9cf93f14a94",
+      "result_bytes": 5984
+    },
+    {
+      "seq": 37,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "1851baa885e854e0f8a8843e1eb748722365a2ecf882922086716cbc7787aeda"
+      },
+      "result_sha256": "4c29225eb9ad2556",
+      "result_bytes": 330
+    },
+    {
+      "seq": 38,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\Users\\jchen\\AppData\\Roaming\\svcupd.exe"
+      },
+      "result_sha256": "e50c532f794350d4",
+      "result_bytes": 283
+    },
+    {
+      "seq": 39,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\Users\\jchen\\Downloads\\Invoice_8841.docm"
+      },
+      "result_sha256": "21e26a4efedb1fbd",
+      "result_bytes": 278
+    },
+    {
+      "seq": 40,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "b55412fdae863c680c6048fddca455bc896baf31beb64f38e5eebdd0ccaf947e"
+      },
+      "result_sha256": "52a2424d22d33214",
+      "result_bytes": 342
+    },
+    {
+      "seq": 41,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "cdn-update-sync.net"
+      },
+      "result_sha256": "067ead401b35661d",
+      "result_bytes": 208
+    },
+    {
+      "seq": 42,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "svcupd.exe"
+      },
+      "result_sha256": "57347301b5ba1c2d",
+      "result_bytes": 571
+    },
+    {
+      "seq": 43,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "svcupd.exe",
+        "limit": 50
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 44,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 45,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 46,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 47,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 48,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 49,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 50,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 51,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 52,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 53,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "schtasks.exe"
+      },
+      "result_sha256": "380543a1941e032e",
+      "result_bytes": 457
+    },
+    {
+      "seq": 54,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50,
+        "contains": "rar.exe"
+      },
+      "result_sha256": "d9da779e6bd3db4c",
+      "result_bytes": 606
+    },
+    {
+      "seq": 55,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 56,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 57,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 58,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 59,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 60,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 61,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 62,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 63,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 64,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 65,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 66,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50,
+        "contains": "wevtutil.exe"
+      },
+      "result_sha256": "b1dfefcb37f9aafb",
+      "result_bytes": 362
+    },
+    {
+      "seq": 67,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 68,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 69,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "powershell.exe"
+      },
+      "result_sha256": "e9c2c4d89ea7e8dd",
+      "result_bytes": 1084
+    },
+    {
+      "seq": 70,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 71,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 72,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 73,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 74,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50
+      },
+      "result_sha256": "e33c4d1a671fcb28",
+      "result_bytes": 1512
+    },
+    {
+      "seq": 75,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50
+      },
+      "result_sha256": "1dd435fc39e359ff",
+      "result_bytes": 8259
+    },
+    {
+      "seq": 76,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "185.220.101.47"
+      },
+      "result_sha256": "8bf589763ca1368a",
+      "result_bytes": 375
+    },
+    {
+      "seq": 77,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "185.220.101.47",
+        "limit": 50
+      },
+      "result_sha256": "1499b9cf93f14a94",
+      "result_bytes": 5984
+    },
+    {
+      "seq": 78,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "1851baa885e854e0f8a8843e1eb748722365a2ecf882922086716cbc7787aeda"
+      },
+      "result_sha256": "4c29225eb9ad2556",
+      "result_bytes": 330
+    },
+    {
+      "seq": 79,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\ProgramData\\fin.rar"
+      },
+      "result_sha256": "25ace9fe6320c199",
+      "result_bytes": 185
+    },
+    {
+      "seq": 80,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\Users\\jchen\\AppData\\Roaming\\svcupd.exe"
+      },
+      "result_sha256": "e50c532f794350d4",
+      "result_bytes": 283
+    },
+    {
+      "seq": 81,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\Users\\jchen\\Downloads\\Invoice_8841.docm"
+      },
+      "result_sha256": "21e26a4efedb1fbd",
+      "result_bytes": 278
+    },
+    {
+      "seq": 82,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "b55412fdae863c680c6048fddca455bc896baf31beb64f38e5eebdd0ccaf947e"
+      },
+      "result_sha256": "52a2424d22d33214",
+      "result_bytes": 342
+    },
+    {
+      "seq": 83,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "cdn-update-sync.net"
+      },
+      "result_sha256": "067ead401b35661d",
+      "result_bytes": 208
+    },
+    {
+      "seq": 84,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "files.mega-sync.io"
+      },
+      "result_sha256": "3cf5b41fde965cdc",
+      "result_bytes": 209
+    },
+    {
+      "seq": 85,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "inv0ice-portal.com"
+      },
+      "result_sha256": "676f67659876cacc",
+      "result_bytes": 110
+    },
+    {
+      "seq": 86,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "svcupd.exe"
+      },
+      "result_sha256": "57347301b5ba1c2d",
+      "result_bytes": 571
+    },
+    {
+      "seq": 87,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "svcupd.exe",
+        "limit": 50
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 88,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 89,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 90,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 91,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 92,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 93,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 94,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 95,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 96,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 97,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "schtasks.exe"
+      },
+      "result_sha256": "380543a1941e032e",
+      "result_bytes": 457
+    },
+    {
+      "seq": 98,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50,
+        "contains": "rar.exe"
+      },
+      "result_sha256": "d9da779e6bd3db4c",
+      "result_bytes": 606
+    },
+    {
+      "seq": 99,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 100,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 101,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 102,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 103,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 104,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 105,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 106,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 107,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 108,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 109,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 110,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50,
+        "contains": "wevtutil.exe"
+      },
+      "result_sha256": "b1dfefcb37f9aafb",
+      "result_bytes": 362
+    },
+    {
+      "seq": 111,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 112,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 113,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "powershell.exe"
+      },
+      "result_sha256": "e9c2c4d89ea7e8dd",
+      "result_bytes": 1084
+    },
+    {
+      "seq": 114,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 115,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 116,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 117,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 118,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50
+      },
+      "result_sha256": "e33c4d1a671fcb28",
+      "result_bytes": 1512
+    },
+    {
+      "seq": 119,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50
+      },
+      "result_sha256": "1dd435fc39e359ff",
+      "result_bytes": 8259
+    },
+    {
+      "seq": 120,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "185.220.101.47"
+      },
+      "result_sha256": "8bf589763ca1368a",
+      "result_bytes": 375
+    },
+    {
+      "seq": 121,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "185.220.101.47",
+        "limit": 50
+      },
+      "result_sha256": "1499b9cf93f14a94",
+      "result_bytes": 5984
+    },
+    {
+      "seq": 122,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "1851baa885e854e0f8a8843e1eb748722365a2ecf882922086716cbc7787aeda"
+      },
+      "result_sha256": "4c29225eb9ad2556",
+      "result_bytes": 330
+    },
+    {
+      "seq": 123,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\ProgramData\\fin.rar"
+      },
+      "result_sha256": "25ace9fe6320c199",
+      "result_bytes": 185
+    },
+    {
+      "seq": 124,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\Users\\jchen\\AppData\\Roaming\\svcupd.exe"
+      },
+      "result_sha256": "e50c532f794350d4",
+      "result_bytes": 283
+    },
+    {
+      "seq": 125,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "C:\\Users\\jchen\\Downloads\\Invoice_8841.docm"
+      },
+      "result_sha256": "21e26a4efedb1fbd",
+      "result_bytes": 278
+    },
+    {
+      "seq": 126,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "b55412fdae863c680c6048fddca455bc896baf31beb64f38e5eebdd0ccaf947e"
+      },
+      "result_sha256": "52a2424d22d33214",
+      "result_bytes": 342
+    },
+    {
+      "seq": 127,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "cdn-update-sync.net"
+      },
+      "result_sha256": "067ead401b35661d",
+      "result_bytes": 208
+    },
+    {
+      "seq": 128,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "files.mega-sync.io"
+      },
+      "result_sha256": "3cf5b41fde965cdc",
+      "result_bytes": 209
+    },
+    {
+      "seq": 129,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "inv0ice-portal.com"
+      },
+      "result_sha256": "676f67659876cacc",
+      "result_bytes": 110
+    },
+    {
+      "seq": 130,
+      "actor": "agent",
+      "tool": "pivot",
+      "args": {
+        "entity": "svcupd.exe"
+      },
+      "result_sha256": "57347301b5ba1c2d",
+      "result_bytes": 571
+    },
+    {
+      "seq": 131,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "contains": "svcupd.exe",
+        "limit": 50
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 132,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 133,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 134,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 135,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 136,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 137,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 138,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 139,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 140,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 141,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "schtasks.exe"
+      },
+      "result_sha256": "380543a1941e032e",
+      "result_bytes": 457
+    },
+    {
+      "seq": 142,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50,
+        "contains": "rar.exe"
+      },
+      "result_sha256": "d9da779e6bd3db4c",
+      "result_bytes": 606
+    },
+    {
+      "seq": 143,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 144,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 145,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 146,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 147,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 148,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 149,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 150,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 151,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 152,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 153,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 154,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "FS-01",
+        "limit": 50,
+        "contains": "wevtutil.exe"
+      },
+      "result_sha256": "b1dfefcb37f9aafb",
+      "result_bytes": 362
+    },
+    {
+      "seq": 155,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 156,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 157,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "powershell.exe"
+      },
+      "result_sha256": "e9c2c4d89ea7e8dd",
+      "result_bytes": 1084
+    },
+    {
+      "seq": 158,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 159,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 160,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    },
+    {
+      "seq": 161,
+      "actor": "agent",
+      "tool": "search_events",
+      "args": {
+        "host": "WS-JCHEN-07",
+        "limit": 50,
+        "contains": "svcupd.exe"
+      },
+      "result_sha256": "78fcde1ae4f64101",
+      "result_bytes": 7172
+    }
+  ],
+  "trace": {},
+  "custody": [
+    {
+      "file": "auth.jsonl",
+      "sha256": "c8b7a9a4fe0254e1d5f72b8252fa96de6fad8adb71521dedd4749fc559e39ae6",
+      "bytes": 8952,
+      "events": 44,
+      "loaded_at": "2026-12-16T23:33:01+00:00"
+    },
+    {
+      "file": "dns.jsonl",
+      "sha256": "6349185ef7a82e1dcf11f8360d2f6f242974f41ba639cf0bed94a7aee120da8a",
+      "bytes": 30849,
+      "events": 161,
+      "loaded_at": "2026-12-16T23:33:01+00:00"
+    },
+    {
+      "file": "edr.jsonl",
+      "sha256": "62ded124a92c96487ab6da24213391406bf4e4aaeb563eb8b2252ab0d3a126e2",
+      "bytes": 13713,
+      "events": 57,
+      "loaded_at": "2026-12-16T23:33:01+00:00"
+    },
+    {
+      "file": "email.jsonl",
+      "sha256": "7a2e9b27c4bcef49a60f198772ebcec1f127fd6d654073d4c0befe658fe4c837",
+      "bytes": 11494,
+      "events": 54,
+      "loaded_at": "2026-12-16T23:33:01+00:00"
+    },
+    {
+      "file": "proxy.jsonl",
+      "sha256": "417822488486d5231b2fb365118da3473a778e9225c026e7e0936bf972f92f4e",
+      "bytes": 43212,
+      "events": 162,
+      "loaded_at": "2026-12-16T23:33:01+00:00"
+    },
+    {
+      "file": "alert.json",
+      "sha256": "a4b2df49dcece0e24e10579b62db829bea4f0b0c9fec21f5f1af50982f133f6d",
+      "bytes": 193,
+      "events": 1,
+      "loaded_at": "2026-12-16T23:33:01+00:00"
+    }
+  ]
+}

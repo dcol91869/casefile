@@ -1,0 +1,190 @@
+{
+  "scenario": "invoice-phish-to-exfil",
+  "patient_zero": {
+    "host": "WS-JCHEN-07",
+    "user": "j.chen"
+  },
+  "steps": [
+    {
+      "step": "initial_access",
+      "event_ids": [
+        "E00438"
+      ],
+      "techniques": [
+        "T1566.001"
+      ]
+    },
+    {
+      "step": "execution",
+      "event_ids": [
+        "E00439",
+        "E00440"
+      ],
+      "techniques": [
+        "T1204.002",
+        "T1059.001",
+        "T1027"
+      ]
+    },
+    {
+      "step": "ingress_tool_transfer",
+      "event_ids": [
+        "E00441",
+        "E00442",
+        "E00443"
+      ],
+      "techniques": [
+        "T1105"
+      ]
+    },
+    {
+      "step": "command_and_control",
+      "event_ids": [
+        "E00444",
+        "E00445",
+        "E00446",
+        "E00447",
+        "E00448",
+        "E00449",
+        "E00450",
+        "E00451",
+        "E00452",
+        "E00453",
+        "E00454",
+        "E00455",
+        "E00456",
+        "E00457",
+        "E00458",
+        "E00459",
+        "E00460",
+        "E00461",
+        "E00462",
+        "E00463",
+        "E00464",
+        "E00465",
+        "E00466",
+        "E00467",
+        "E00468",
+        "E00469"
+      ],
+      "techniques": [
+        "T1071.001"
+      ]
+    },
+    {
+      "step": "persistence",
+      "event_ids": [
+        "E00470"
+      ],
+      "techniques": [
+        "T1053.005"
+      ]
+    },
+    {
+      "step": "credential_access",
+      "event_ids": [
+        "E00471"
+      ],
+      "techniques": [
+        "T1003.001"
+      ]
+    },
+    {
+      "step": "lateral_movement",
+      "event_ids": [
+        "E00472"
+      ],
+      "techniques": [
+        "T1021.001",
+        "T1078"
+      ]
+    },
+    {
+      "step": "collection",
+      "event_ids": [
+        "E00473",
+        "E00474"
+      ],
+      "techniques": [
+        "T1560.001"
+      ]
+    },
+    {
+      "step": "exfiltration",
+      "event_ids": [
+        "E00475",
+        "E00476"
+      ],
+      "techniques": [
+        "T1567.002"
+      ]
+    },
+    {
+      "step": "defense_evasion",
+      "event_ids": [
+        "E00477"
+      ],
+      "techniques": [
+        "T1070.001"
+      ]
+    }
+  ],
+  "affected_hosts": [
+    "FS-01",
+    "WS-JCHEN-07"
+  ],
+  "compromised_accounts": [
+    "adm.svc_backup",
+    "j.chen"
+  ],
+  "iocs": [
+    "185.220.101.47",
+    "1851baa885e854e0f8a8843e1eb748722365a2ecf882922086716cbc7787aeda",
+    "b55412fdae863c680c6048fddca455bc896baf31beb64f38e5eebdd0ccaf947e",
+    "cdn-update-sync.net",
+    "files.mega-sync.io",
+    "inv0ice-portal.com"
+  ],
+  "malicious_event_ids": [
+    "E00438",
+    "E00439",
+    "E00440",
+    "E00441",
+    "E00442",
+    "E00443",
+    "E00444",
+    "E00445",
+    "E00446",
+    "E00447",
+    "E00448",
+    "E00449",
+    "E00450",
+    "E00451",
+    "E00452",
+    "E00453",
+    "E00454",
+    "E00455",
+    "E00456",
+    "E00457",
+    "E00458",
+    "E00459",
+    "E00460",
+    "E00461",
+    "E00462",
+    "E00463",
+    "E00464",
+    "E00465",
+    "E00466",
+    "E00467",
+    "E00468",
+    "E00469",
+    "E00470",
+    "E00471",
+    "E00472",
+    "E00473",
+    "E00474",
+    "E00475",
+    "E00476",
+    "E00477"
+  ]
+}

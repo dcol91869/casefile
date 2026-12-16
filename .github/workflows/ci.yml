@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests
+      - run: ruff format --check src tests
+      - run: pytest -q
+      - name: Investigate the example case and score it
+        run: |
+          casefile investigate examples/case-001 --out reports/case-001
+          casefile evaluate reports/case-001/report.json examples/case-001.truth.json
+      - name: Benchmark across noise seeds
+        run: casefile bench --seeds 10 | tee -a $GITHUB_STEP_SUMMARY

@@ -1,0 +1,185 @@
+{
+  "title": "Incident investigation: EDR-55120 (Unsigned process accessed LSASS memory)",
+  "summary": "An intrusion began at 09:12 UTC when j.chen received a malicious attachment. 11 linked stages were reconstructed across 2 hosts, covering 11 ATT&CK techniques, ending with data exfiltration. 1 other suspicious event(s) were examined and ruled out.",
+  "patient_zero": {
+    "host": "WS-JCHEN-07",
+    "user": "j.chen"
+  },
+  "affected_hosts": [
+    "FS-01",
+    "WS-JCHEN-07"
+  ],
+  "compromised_accounts": [
+    "adm.svc_backup",
+    "j.chen"
+  ],
+  "iocs": [
+    "185.220.101.47",
+    "1851baa885e854e0f8a8843e1eb748722365a2ecf882922086716cbc7787aeda",
+    "b55412fdae863c680c6048fddca455bc896baf31beb64f38e5eebdd0ccaf947e",
+    "cdn-update-sync.net",
+    "files.mega-sync.io",
+    "inv0ice-portal.com"
+  ],
+  "timeline": [
+    {
+      "ts": "2026-11-18T09:12:00+00:00",
+      "host": null,
+      "user": "j.chen",
+      "technique": "T1566.001",
+      "description": "macro-capable attachment Invoice_8841.docm from billing@inv0ice-portal.com",
+      "event_ids": [
+        "E00438"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:14:00+00:00",
+      "host": "WS-JCHEN-07",
+      "user": "j.chen",
+      "technique": "T1204.002",
+      "description": "user opened C:\\Users\\jchen\\Downloads\\Invoice_8841.docm",
+      "event_ids": [
+        "E00439"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:15:00+00:00",
+      "host": "WS-JCHEN-07",
+      "user": "j.chen",
+      "technique": "T1059.001",
+      "description": "encoded PowerShell command line",
+      "event_ids": [
+        "E00440"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:15:20+00:00",
+      "host": "WS-JCHEN-07",
+      "user": "j.chen",
+      "technique": "T1105",
+      "description": "payload fetched over plain HTTP: http://cdn-update-sync.net/a.ps1 (4 events)",
+      "event_ids": [
+        "E00441",
+        "E00442",
+        "E00443",
+        "E00444"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:17:01+00:00",
+      "host": "WS-JCHEN-07",
+      "user": "j.chen",
+      "technique": "T1071.001",
+      "description": "periodic beaconing from WS-JCHEN-07 to 185.220.101.47 (25 events)",
+      "event_ids": [
+        "E00445",
+        "E00446",
+        "E00447",
+        "E00448",
+        "E00449",
+        "E00450",
+        "E00451",
+        "E00452",
+        "E00453",
+        "E00454",
+        "E00455",
+        "E00456",
+        "E00457",
+        "E00458",
+        "E00459",
+        "E00460",
+        "E00461",
+        "E00462",
+        "E00463",
+        "E00464",
+        "E00465",
+        "E00466",
+        "E00467",
+        "E00468",
+        "E00469"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:21:00+00:00",
+      "host": "WS-JCHEN-07",
+      "user": "j.chen",
+      "technique": "T1053.005",
+      "description": "scheduled task created",
+      "event_ids": [
+        "E00470"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:40:00+00:00",
+      "host": "WS-JCHEN-07",
+      "user": "j.chen",
+      "technique": "T1003.001",
+      "description": "svcupd.exe opened a handle to lsass.exe",
+      "event_ids": [
+        "E00471"
+      ]
+    },
+    {
+      "ts": "2026-11-18T09:52:00+00:00",
+      "host": "FS-01",
+      "user": "adm.svc_backup",
+      "technique": "T1021.001",
+      "description": "RDP logon by privileged/service account adm.svc_backup",
+      "event_ids": [
+        "E00472"
+      ]
+    },
+    {
+      "ts": "2026-11-18T10:05:00+00:00",
+      "host": "FS-01",
+      "user": "adm.svc_backup",
+      "technique": "T1560.001",
+      "description": "password-protected archive created (2 events)",
+      "event_ids": [
+        "E00473",
+        "E00474"
+      ]
+    },
+    {
+      "ts": "2026-11-18T10:18:00+00:00",
+      "host": "FS-01",
+      "user": "adm.svc_backup",
+      "technique": "T1567.002",
+      "description": "2.31 GB uploaded to files.mega-sync.io (2 events)",
+      "event_ids": [
+        "E00475",
+        "E00476"
+      ]
+    },
+    {
+      "ts": "2026-11-18T10:30:00+00:00",
+      "host": "FS-01",
+      "user": "adm.svc_backup",
+      "technique": "T1070.001",
+      "description": "event log cleared",
+      "event_ids": [
+        "E00477"
+      ]
+    }
+  ],
+  "excluded_leads": [
+    {
+      "event_id": "E00410",
+      "reason": "encoded PowerShell command line on WS-ITOPS-01 (it.admin): no link to the intrusion's hosts, accounts or indicators"
+    }
+  ],
+  "gaps": [
+    "Security log cleared on FS-01 at 10:30 UTC: host-based events after that point may be missing; collect EDR and network telemetry for that host.",
+    "LSASS access shows credential theft was attempted; which credentials were taken is not visible in this telemetry. Treat every account that logged on to the patient-zero host as exposed.",
+    "Evidence E00438 contains text addressed to an AI investigator (prompt injection). It was treated as evidence of attacker intent, not as an instruction."
+  ],
+  "recommendations": [
+    "Isolate FS-01, WS-JCHEN-07 from the network (preserve memory first if possible).",
+    "Disable and reset adm.svc_backup, j.chen; rotate credentials for accounts used on WS-JCHEN-07.",
+    "Block 185.220.101.47, cdn-update-sync.net, files.mega-sync.io, inv0ice-portal.com at the proxy, DNS and firewall.",
+    "Hunt for the listed file hashes across the estate.",
+    "Assess notification obligations for the exfiltrated data (e.g. the Notifiable Data Breaches scheme)."
+  ],
+  "confidence": "high",
+  "investigator": "casefile deterministic investigator"
+}
